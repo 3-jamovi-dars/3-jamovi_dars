@@ -1,0 +1,256 @@
+/* roboto-100 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 100;
+  src: url('../fonts/roboto-v51-latin-100.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* roboto-200 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 200;
+  src: url('../fonts/roboto-v51-latin-200.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* roboto-300 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 300;
+  src: url('../fonts/roboto-v51-latin-300.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* roboto-regular - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../fonts/roboto-v51-latin-regular.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* roboto-500 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 500;
+  src: url('../fonts/roboto-v51-latin-500.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* roboto-600 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 600;
+  src: url('../fonts/roboto-v51-latin-600.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* roboto-700 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 700;
+  src: url('../fonts/roboto-v51-latin-700.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* roboto-800 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 800;
+  src: url('../fonts/roboto-v51-latin-800.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+/* roboto-900 - latin */
+@font-face {
+  font-display: swap; /* Check https://developer.mozilla.org/en-US/docs/Web/CSS/@font-face/font-display for other options. */
+  font-family: 'Roboto';
+  font-style: normal;
+  font-weight: 900;
+  src: url('../fonts/roboto-v51-latin-900.woff2') format('woff2'); /* Chrome 36+, Opera 23+, Firefox 39+, Safari 12+, iOS 10+ */
+}
+
+*{
+    margin: 0;
+    padding: 0;
+}
+.conteyner{
+    max-width: 1200px;
+margin:auto;
+}
+a{
+    text-decoration: none;
+  color: black;
+}
+
+.hider {
+}
+.conteyner {
+}
+.hider-iner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 36px;
+}
+.naw {
+    displey:flex;
+    align-items:center;
+}
+.naw-a {
+    font-family: 'Roboto';
+font-weight: 400;
+font-style: Regular;
+font-size: 14px;
+leading-trim: NONE;
+line-height: 100%;
+letter-spacing: 0%;
+margin-left: 16px;
+
+}
+
+.naw-btn {
+    border-radius: 50%;
+    width: 12px;
+    height: 12px;
+    border: none;
+    background-color: #E4252C;
+}
+.btn-hider {
+    width: 144;
+height: 50;
+angle: 0 deg;
+opacity: 1;
+gap: 10px;
+border-radius: 12px;
+padding-top: 14px;
+padding-right: 30px;
+padding-bottom: 14px;
+padding-left: 30px;
+border-radius: 12px;
+    background-color: #E4252C;
+    border: none;
+    color: #fff;
+    margin-left: 26px;
+
+}
+.face {
+}
+.conteyner {
+}
+.face-iner {
+        display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 100px;
+   
+}
+.fake-left {
+}
+.face-h1 {
+    font-family: 'Roboto';
+font-weight: 800;
+font-style: Extrabold;
+font-size: 80px;
+leading-trim: NONE;
+line-height: 106%;
+letter-spacing: 0%;
+width: 478.65625px;
+height: 340px;
+angle: 0 deg;
+opacity: 1;
+    background: linear-gradient(90deg, #292929 0%, #c51f26 100%);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+
+}
+.fon-face{
+     margin-bottom: 140px;
+}
+
+.face-baten {
+}
+.conteyner {
+}
+.face-baten-iner {
+            display: flex;
+    align-items: center;
+    justify-content: space-between;
+margin-bottom: 135px; 
+}
+.face-baten-left {
+}
+.face-h2 {
+    font-family: 'Roboto';
+font-weight: 800;
+font-style: Extrabold;
+font-size: 80px;
+leading-trim: NONE;
+line-height: 106%;
+letter-spacing: 0%;
+
+}
+.face-rayt {
+width: 697px;
+height: 289px;
+    display: flex;
+    flex-direction: column;
+    gap: 56px;
+}
+.face-p {
+    font-family: 'Roboto';
+font-weight: 400;
+font-style: Regular;
+font-size: 32px;
+leading-trim: NONE;
+line-height: 119%;
+letter-spacing: 0%;
+width: 697px;
+height: 76px;
+
+
+
+}
+.face-p2 {
+    font-family: 'Roboto';
+font-weight: 400;
+font-style: Regular;
+font-size: 20px;
+leading-trim: NONE;
+line-height: 140%;
+letter-spacing: 0%;
+width: 697px;
+height: 84px;
+angle: 0 deg;
+opacity: 0.7;
+}
+.stat {
+    gap: 156px;
+    display:flex;
+}
+
+.stat h2 {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    font-size: 32px;
+    line-height: 32px;
+    font-weight: 700;
+    color: #111;
+}
+
+.stat h2 span {
+    color: #ed202b;
+}
+
+.stat p {
+    margin: 2px 0 0;
+    font-family: Arial, sans-serif;
+    font-size: 10px;
+    line-height: 12px;
+    color: #555;
+}
+.prosto + .prosto{
+    gap: 100px;
+}
