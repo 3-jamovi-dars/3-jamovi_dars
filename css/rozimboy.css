@@ -1,0 +1,378 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.testimonials {
+    width: 100%;
+    background: #fff;
+    padding: 110px 0 120px;
+    overflow: hidden;
+}
+
+.testimonials-container {
+    width: 870px;
+    max-width: calc(100% - 40px);
+    margin: 0 auto;
+
+    display: flex;
+    align-items: center;
+    gap: 25px;
+
+    position: relative;
+}
+
+
+/* LEFT */
+
+.testimonials-title {
+    width: 265px;
+    flex-shrink: 0;
+}
+
+.testimonials-title span {
+    display: block;
+
+    width: 105px;
+    height: 1px;
+
+    color: #777;
+    font-size: 11px;
+    font-weight: 400;
+
+    border-top: 1px solid #777;
+
+    padding-top: 0;
+    margin-bottom: 18px;
+}
+
+.testimonials-title h2 {
+    margin: 0 0 10px;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 42px;
+    line-height: 1.05;
+    font-weight: 700;
+
+    color: #252525;
+}
+
+.testimonials-title p {
+    width: 270px;
+
+    margin: 0 0 20px;
+
+    font-size: 11px;
+    line-height: 1.5;
+
+    color: #444;
+}
+
+.explore-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+
+    height: 30px;
+    padding: 0 16px;
+
+    background: #f5222d;
+    color: white;
+
+    border-radius: 6px;
+
+    text-decoration: none;
+
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.explore-btn span {
+    width: auto;
+    height: auto;
+
+    margin: 0;
+
+    color: white;
+    background: transparent;
+
+    font-size: 18px;
+    line-height: 1;
+}
+
+
+/* =========================
+   CARDS
+========================= */
+
+.testimonial-cards {
+    width: 580px;
+
+    display: flex;
+    gap: 10px;
+
+    overflow: hidden;
+}
+
+.testimonial-card {
+    width: 400px;
+    min-width: 400px;
+    height: 230px;
+
+    padding: 15px;
+
+    background: #fff;
+
+    box-shadow: 0 4px 25px rgba(0, 0, 0, 0.08);
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    margin-bottom: 8px;
+}
+
+.user-info img {
+    width: 58px;
+    height: 58px;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    object-fit: cover;
+}
+
+.user-info h3 {
+    margin: 0;
+
+    color: #f1262d;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.testimonial-card>p {
+    margin: 0;
+
+    color: #666;
+
+    font-size: 11px;
+    line-height: 1.65;
+}
+
+
+/* =========================
+   ARROWS
+========================= */
+
+.testimonial-arrows {
+    position: absolute;
+
+    right: 105px;
+    bottom: -55px;
+
+    display: flex;
+    gap: 10px;
+}
+
+.testimonial-arrows button {
+    width: 30px;
+    height: 30px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: #f5222d;
+    color: white;
+
+    font-size: 21px;
+    line-height: 30px;
+
+    cursor: pointer;
+}
+
+
+/* =========================
+   BOOK A MEETING
+========================= */
+
+.meeting {
+    width: 100%;
+
+    padding: 55px 0 45px;
+
+    background: linear-gradient(100deg,
+            #191919 0%,
+            #191919 47%,
+            #942126 100%);
+
+    color: white;
+}
+
+.meeting-container {
+    width: 870px;
+    max-width: calc(100% - 40px);
+
+    margin: 0 auto;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 80px;
+}
+
+
+/* LEFT */
+
+.meeting-content {
+    width: 400px;
+}
+
+.meeting-content>span {
+    position: relative;
+
+    display: inline-block;
+
+    margin-bottom: 22px;
+
+    color: #999;
+
+    font-size: 11px;
+}
+
+.meeting-content>span::after {
+    content: "";
+
+    position: absolute;
+
+    width: 35px;
+    height: 1px;
+
+    left: 100px;
+    top: 50%;
+
+    background: #777;
+}
+
+.meeting-content h2 {
+    margin: 0 0 22px;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 42px;
+    line-height: 1.08;
+    font-weight: 700;
+
+    color: #fff;
+}
+
+.meeting-content p {
+    width: 400px;
+
+    margin: 0;
+
+    color: #999;
+
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+
+/* FORM */
+
+.meeting-form {
+    width: 275px;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 9px;
+}
+
+.meeting-form input,
+.meeting-form textarea {
+    width: 100%;
+
+    padding: 7px 9px;
+
+    border: 1px solid #888;
+    outline: none;
+
+    background: transparent;
+    color: white;
+
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 10px;
+}
+
+.meeting-form input {
+    height: 25px;
+}
+
+.meeting-form textarea {
+    height: 63px;
+
+    resize: none;
+}
+
+.meeting-form input::placeholder,
+.meeting-form textarea::placeholder {
+    color: #999;
+}
+
+.meeting-form button {
+    align-self: center;
+
+    width: 65px;
+    height: 31px;
+
+    margin-top: 4px;
+
+    border: none;
+
+    background: #f5222d;
+    color: white;
+
+    font-size: 10px;
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 800px) {
+
+    .testimonials-container {
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .testimonial-cards {
+        width: 100%;
+    }
+
+    .meeting-container {
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .meeting-form {
+        width: 100%;
+        max-width: 400px;
+    }
+}
