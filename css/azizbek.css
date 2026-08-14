@@ -1,0 +1,119 @@
+/* order  */
+.order {
+}
+.container {
+}
+.order-inner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 135px;
+  gap: 49px;
+}
+.img {
+  box-shadow: 0px 11.99px 37.97px 0px #0000000d;
+}
+
+/* footer  */
+ .footer {
+  color: #fff;
+  font-family: Inter;
+}
+.footer-inner {
+  display: flex;
+  align-items: center;
+  background-color: black;
+  padding: 0 156px;
+  padding-top: 178px;
+  padding-bottom: 72px;
+  justify-content: space-between;
+}
+
+.footer-left {
+}
+.footer-left-text {
+  display: flex;
+  align-items: center;
+  gap: 21px;
+  margin-bottom: 38px;
+  color: #fff;
+}
+.footer-right {
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+}
+.footer-right-list {
+  display: flex;
+  align-items: center;
+  gap: 95px;
+  list-style-type: none;
+  text-decoration: none;
+  margin-bottom: 47px;
+}
+.footer-right-text {
+  font-family: Inter;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 21px;
+  line-height: 25.2px;
+  letter-spacing: 2%;
+  color: #ffffff;
+}
+.footer-title {
+  font-family: Inter;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 31.5px;
+  line-height: 25.2px;
+  letter-spacing: 2%;
+  color: #ffffff;
+  margin-bottom: 23px;
+}
+.footer-inp {
+  width: 640px;
+  height: 60px;
+  background-color: #272727;
+  outline: none;
+  border: none;
+  border-radius: 5px;
+}
+.btn {
+  background-color: #e4252c;
+  color: #fff;
+  position: relative;
+  left: 505px;
+  bottom: 50px;
+  width: 151;
+  height: 44;
+  opacity: 1;
+  gap: 10.5px;
+  border-radius: 4.2px;
+  padding-top: 10.5px;
+  padding-right: 31.5px;
+  padding-bottom: 10.5px;
+  padding-left: 31.5px;
+}
+.footer-bottom {
+  background-color: #e4252c;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 32px 0;
+}
+.footer-bottom-text {
+  font-family: Inter;
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 21px;
+  line-height: 25.2px;
+  letter-spacing: 2%;
+  padding-left: 158px;
+}
+.footer-bottom-list {
+  list-style-type: none;
+  display: flex;
+  align-items: center;
+  gap: 23px;
+  padding-right: 158px;
+}
